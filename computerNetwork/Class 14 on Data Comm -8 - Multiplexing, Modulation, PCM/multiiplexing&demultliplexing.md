@@ -334,12 +334,8 @@ TDM is a technique in which multiple signals are transmitted through a single co
 ## 2. How Does TDM Work?
 
 Suppose three computers (A, B, and C) want to transmit data through a single communication channel.
+<img width="703" height="371" alt="image" src="https://github.com/user-attachments/assets/e42c1519-cb89-4865-9117-dec54b1bcab8" />
 
-```text
-Computer A ──┐
-Computer B ──┼──> MUX ──> Shared Channel ──> DEMUX ──> Receivers
-Computer C ──┘
-```
 
 - **MUX (Multiplexer):** Combines data from multiple input devices.
 - **Shared Channel:** Carries data from different devices in assigned time slots.
@@ -387,6 +383,14 @@ The process repeats continuously.
 **Example:** A fixed schedule where A, B, and C transmit in turns.
 
 ### B. Statistical TDM (Asynchronous TDM)
+
+Asynchronous TDM is a technique in which time slots are dynamically assigned only to devices that have data to transmit.
+
+বাংলায় ব্যাখ্যা:
+
+এখানে যেসব ডিভাইসের ডেটা পাঠানোর প্রয়োজন হয়, শুধু তাদেরকেই Time Slot দেওয়া হয়। ডেটা না থাকলে কোনো Time Slot নষ্ট হয় না।
+<img width="595" height="324" alt="image" src="https://github.com/user-attachments/assets/0a742915-2a20-4448-939e-316268a39c43" />
+
 <img width="1076" height="518" alt="image" src="https://github.com/user-attachments/assets/617fcf5b-2dca-454e-bebd-e6d2126d5812" />
 
 - Time slots are allocated dynamically to devices that have data to send.
