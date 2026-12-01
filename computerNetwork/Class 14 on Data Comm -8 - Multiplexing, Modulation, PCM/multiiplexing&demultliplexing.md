@@ -327,10 +327,8 @@ Here, `λ` (Lambda) represents wavelength.
 
 ## 1. What is TDM?
 
-**TDM (Time Division Multiplexing)** is a technique in which multiple devices share a single communication channel by transmitting data at different time slots.
-
+TDM is a technique in which multiple signals are transmitted through a single communication channel by assigning different time slots to each signal.
 **বাংলায়:** TDM হলো এমন একটি পদ্ধতি, যেখানে একাধিক ডিভাইস একটি Communication Channel ব্যবহার করে, কিন্তু প্রত্যেকে নির্দিষ্ট সময়ে ডেটা পাঠায়।
-
 **Example:** একটিমাত্র রাস্তা দিয়ে একাধিক গাড়ি পালাক্রমে চলার মতো।
 
 ## 2. How Does TDM Work?
