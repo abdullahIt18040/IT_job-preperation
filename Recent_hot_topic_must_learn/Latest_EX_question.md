@@ -79,3 +79,50 @@ Answer: Softmax.
 - Dying ReLU → Neurons may stop learning due to zero output.
 
 **Exam Shortcut:** Hidden Layer = ReLU.
+##
+
+
+<img width="743" height="384" alt="image" src="https://github.com/user-attachments/assets/b53c0563-957f-4625-a532-c638f1eca8b6" />
+
+# Percentage Decrease in AI Model Failure Rate
+
+## 1. Problem
+
+A model's accuracy rises from 80% to 92%. By how much does its failure rate decrease?
+
+## 2. Step-by-Step Solution
+
+### Step 1: Calculate Initial Failure Rate
+
+Formula:
+
+Failure Rate = 100% - Accuracy
+
+Initial Accuracy = 80%
+
+Initial Failure Rate = 100% - 80% = **20%**
+
+### Step 2: Calculate New Failure Rate
+
+New Accuracy = 92%
+
+New Failure Rate = 100% - 92% = **8%**
+
+### Step 3: Calculate Decrease
+
+Decrease = Initial Failure Rate - New Failure Rate
+
+= 20% - 8% = **12 percentage points**
+
+### Step 4: Calculate Percentage Decrease
+
+Formula:
+
+Percentage Decrease =
+
+<img width="686" height="176" alt="image" src="https://github.com/user-attachments/assets/47f9f6a1-5d53-4ad4-9fdb-9e4e8326be49" />
+
+## 3. Final Answer
+
+**The failure rate decreases by 60%.**
+
