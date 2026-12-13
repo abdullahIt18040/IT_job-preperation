@@ -133,4 +133,5 @@ Ans:Temperature = 0 generally gives the most consistent and predictable output f
 ## which database structure is preferred in microservice
  ans: Database per Service (Database-per-Microservice) pattern is preferred in Microservice Architecture.
  <img width="970" height="253" alt="image" src="https://github.com/user-attachments/assets/31440e8a-fe73-4717-ae87-8a7dc6aeb458" />
+<img width="1073" height="350" alt="image" src="https://github.com/user-attachments/assets/d3a3675c-d19c-4158-a6fc-00c150ab0d1e" />
 
