@@ -14,11 +14,13 @@ A confidently false answer produced by an AI model is called a Hallucination (AI
 <img width="960" height="396" alt="image" src="https://github.com/user-attachments/assets/a7cd5062-6b72-4a8f-aab2-89904470b2f2" />
 ## what does model context protocol use?
 <img width="734" height="412" alt="image" src="https://github.com/user-attachments/assets/86b62c0c-ceaa-4f4d-8442-74f2f0078f73" />
-## which activation function is commonly used in hidden layers?
+
+
+## which activation function is commonly used in hidden layers ?
 
     Ans : ReLU (Rectified Linear Unit) Activation Function
 
-## 1. What is ReLU?
+##  What is ReLU?
 
 <img width="958" height="533" alt="image" src="https://github.com/user-attachments/assets/e4f76f05-2d52-4c59-9c1d-93aa2e6dad04" />
 
