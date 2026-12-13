@@ -3,9 +3,9 @@
 <img width="429" height="179" alt="image" src="https://github.com/user-attachments/assets/18b77416-3c6e-4573-b8b5-55a7409bb776" />
 <img width="810" height="442" alt="image" src="https://github.com/user-attachments/assets/58047935-4135-4f2d-9284-545a47b2b89d" />
 
-### AI Hallucination
+### what is AI Hallucination? 
 ```
 A confidently false answer produced by an AI model is called a Hallucination (AI Hallucination).
 
 বাংলায়: AI যখন ভুল বা কাল্পনিক তথ্যকে আত্মবিশ্বাসের সঙ্গে সঠিক তথ্য হিসেবে উপস্থাপন করে, তখন তাকে AI Hallucination বলে।
-``
+```
