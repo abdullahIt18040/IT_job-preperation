@@ -9,3 +9,6 @@ A confidently false answer produced by an AI model is called a Hallucination (AI
 
 বাংলায়: AI যখন ভুল বা কাল্পনিক তথ্যকে আত্মবিশ্বাসের সঙ্গে সঠিক তথ্য হিসেবে উপস্থাপন করে, তখন তাকে AI Hallucination বলে।
 ```
+### which  architecture does the chatGpt model mainly use?
+
+<img width="960" height="396" alt="image" src="https://github.com/user-attachments/assets/a7cd5062-6b72-4a8f-aab2-89904470b2f2" />
