@@ -12,3 +12,68 @@ A confidently false answer produced by an AI model is called a Hallucination (AI
 ### which  architecture does the chatGpt model mainly use?
 
 <img width="960" height="396" alt="image" src="https://github.com/user-attachments/assets/a7cd5062-6b72-4a8f-aab2-89904470b2f2" />
+## what does model context protocol use?
+<img width="734" height="412" alt="image" src="https://github.com/user-attachments/assets/86b62c0c-ceaa-4f4d-8442-74f2f0078f73" />
+## which activation function is commonly used in hidden layers?
+
+    Ans : ReLU (Rectified Linear Unit) Activation Function
+
+## 1. What is ReLU?
+
+<img width="958" height="533" alt="image" src="https://github.com/user-attachments/assets/e4f76f05-2d52-4c59-9c1d-93aa2e6dad04" />
+
+
+
+
+## 6. Disadvantage of ReLU
+
+**Dying ReLU Problem:** Some neurons may always produce zero output for negative inputs and stop learning.
+
+## 7. Comparison of Activation Functions
+
+| Activation Function | Common Use |
+|---|---|
+| ReLU | Hidden layers |
+| Sigmoid | Binary classification output |
+| Softmax | Multi-class classification output |
+| Tanh | Hidden layers in some neural networks |
+| Leaky ReLU | Hidden layers; helps address dying ReLU |
+
+## 8. IT Job Exam Questions
+
+**Q1. Which activation function is commonly used in hidden layers?**
+
+Answer: ReLU (Rectified Linear Unit).
+
+**Q2. What is the full form of ReLU?**
+
+Answer: Rectified Linear Unit.
+
+**Q3. What is the mathematical formula of ReLU?**
+
+Answer: f(x) = max(0, x).
+
+**Q4. What happens when ReLU receives a negative input?**
+
+Answer: It returns zero.
+
+**Q5. Which activation function is commonly used for binary classification output?**
+
+Answer: Sigmoid.
+
+**Q6. Which activation function is commonly used for multi-class classification output?**
+
+Answer: Softmax.
+
+---
+
+## 9. Important Points to Remember
+
+- ReLU → Hidden Layers.
+- Sigmoid → Binary Classification.
+- Softmax → Multi-class Classification.
+- Tanh → Output range is -1 to +1.
+- ReLU formula → max(0, x).
+- Dying ReLU → Neurons may stop learning due to zero output.
+
+**Exam Shortcut:** Hidden Layer = ReLU.
