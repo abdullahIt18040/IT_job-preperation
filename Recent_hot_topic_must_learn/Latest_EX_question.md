@@ -129,3 +129,8 @@ Percentage Decrease =
 
 ## Question: What temperature setting gives the most consistent output from an AI model?
 Ans:Temperature = 0 generally gives the most consistent and predictable output from an AI model.
+
+## which database structure is preferred in microservice
+ ans: Database per Service (Database-per-Microservice) pattern is preferred in Microservice Architecture.
+ <img width="970" height="253" alt="image" src="https://github.com/user-attachments/assets/31440e8a-fe73-4717-ae87-8a7dc6aeb458" />
+
