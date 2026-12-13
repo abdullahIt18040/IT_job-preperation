@@ -125,4 +125,7 @@ Percentage Decrease =
 ## 3. Final Answer
 
 **The failure rate decreases by 60%.**
+<img width="937" height="372" alt="image" src="https://github.com/user-attachments/assets/7ef63290-65a0-4e00-953c-a8da11f7ec69" />
 
+## Question: What temperature setting gives the most consistent output from an AI model?
+Ans:Temperature = 0 generally gives the most consistent and predictable output from an AI model.
