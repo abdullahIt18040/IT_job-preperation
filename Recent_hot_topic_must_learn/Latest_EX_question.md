@@ -135,3 +135,5 @@ Ans:Temperature = 0 generally gives the most consistent and predictable output f
  <img width="970" height="253" alt="image" src="https://github.com/user-attachments/assets/31440e8a-fe73-4717-ae87-8a7dc6aeb458" />
 <img width="1073" height="350" alt="image" src="https://github.com/user-attachments/assets/d3a3675c-d19c-4158-a6fc-00c150ab0d1e" />
 
+<img width="1019" height="502" alt="image" src="https://github.com/user-attachments/assets/08c175dc-22a5-4973-b33d-2537d036e837" />
+<img width="578" height="96" alt="image" src="https://github.com/user-attachments/assets/8654f8b5-4839-4f41-b3ed-1294085ac8f5" />
