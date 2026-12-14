@@ -189,4 +189,7 @@ ans: Puppet
 ```
 <img width="409" height="226" alt="image" src="https://github.com/user-attachments/assets/70f1b52e-cfb2-447e-85d1-6471c709a34e" />
 
+<img width="450" height="59" alt="image" src="https://github.com/user-attachments/assets/e0084c18-bc40-4751-8db1-44b5becb3a90" />
+<img width="582" height="350" alt="image" src="https://github.com/user-attachments/assets/5e2f2d3b-c36b-48ca-8172-9cc23451cc69" />
+
 
