@@ -137,3 +137,14 @@ Ans:Temperature = 0 generally gives the most consistent and predictable output f
 
 <img width="1019" height="502" alt="image" src="https://github.com/user-attachments/assets/08c175dc-22a5-4973-b33d-2537d036e837" />
 <img width="578" height="96" alt="image" src="https://github.com/user-attachments/assets/8654f8b5-4839-4f41-b3ed-1294085ac8f5" />
+
+### Question
+### The server responds to ping, but the service/database is not working. How do you find which port has the problem?
+<img width="984" height="574" alt="image" src="https://github.com/user-attachments/assets/a065f53f-847c-4898-8cdc-a62806e3c4d0" />]
+<img width="927" height="695" alt="image" src="https://github.com/user-attachments/assets/60caeefa-660f-4bef-9553-faaa2c646eb8" />
+<img width="985" height="610" alt="image" src="https://github.com/user-attachments/assets/b6c66b2e-04fa-4a64-a0d0-0aa2c1d54acf" />
+
+<img width="658" height="65" alt="image" src="https://github.com/user-attachments/assets/aebce9e0-a79c-4b06-ab98-f2869d219f29" />
+<img width="890" height="366" alt="image" src="https://github.com/user-attachments/assets/6783ee03-f6b2-4c7f-93be-f987c0b7fd5b" />
+<img width="519" height="436" alt="image" src="https://github.com/user-attachments/assets/7436d669-d3de-4744-a0b1-0999d7491235" />
+
