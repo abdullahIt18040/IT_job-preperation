@@ -196,4 +196,18 @@ ans: Puppet
 <img width="681" height="63" alt="image" src="https://github.com/user-attachments/assets/f4f31b6c-a3b8-47ea-9e92-6e2c6e67d96a" />
 <img width="961" height="463" alt="image" src="https://github.com/user-attachments/assets/86aa80b7-8013-4e8c-979f-fc00556386eb" />
 
+### A quadratic \(O(n^2)\) algorithm processes 1,000 elements in 30 seconds. How many elements can it process in 2 minutes?
+
+```
+
+1. Understanding the Question
+Given:
+- Initial elements (\(n_1\)) = 1,000
+- Initial time (\(T_1\)) = 30 seconds
+- New time (\(T_2\)) = 2 minutes = 120 seconds
+- Complexity = \(O(n^2)\)
+
+```
+<img width="794" height="545" alt="image" src="https://github.com/user-attachments/assets/92f558cf-b41b-482a-aa51-6d5509ce996f" />
+<img width="774" height="415" alt="image" src="https://github.com/user-attachments/assets/de14f56f-3790-4c66-a1dd-12ac6a851b77" />
 
