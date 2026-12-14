@@ -183,3 +183,10 @@ ans: Kubernetes
 <img width="636" height="415" alt="image" src="https://github.com/user-attachments/assets/0f7e60bb-0aed-441f-abe0-e23147023b2f" />
 <img width="597" height="274" alt="image" src="https://github.com/user-attachments/assets/c7eb5612-f862-407d-8428-cbab74323f52" />
 
+## Q: Which tool is used for Configuration Management?
+```
+ans: Puppet
+```
+<img width="409" height="226" alt="image" src="https://github.com/user-attachments/assets/70f1b52e-cfb2-447e-85d1-6471c709a34e" />
+
+
