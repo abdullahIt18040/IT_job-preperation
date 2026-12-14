@@ -165,3 +165,14 @@ Wireshark হলো একটি Network Packet Analyzer, যা Network-এর 
 ```
 <img width="438" height="301" alt="image" src="https://github.com/user-attachments/assets/20c5241b-6440-464c-bd46-4abe0403cf2d" />
 
+### Which command gives user read, write, execute; group read; others execute?
+
+```
+Correct Answer: chmod 741
+
+```
+<img width="982" height="649" alt="image" src="https://github.com/user-attachments/assets/285be075-b3ac-4c49-986d-60d58c8e8cb7" />
+<img width="1123" height="512" alt="image" src="https://github.com/user-attachments/assets/6cbda3a4-3604-4312-9600-ce591420fa6c" />
+<img width="854" height="466" alt="image" src="https://github.com/user-attachments/assets/8f5ae764-8282-471e-886b-e5012e5d8f93" />
+
+
