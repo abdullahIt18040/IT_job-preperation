@@ -154,3 +154,13 @@ Ans:Temperature = 0 generally gives the most consistent and predictable output f
 <img width="655" height="190" alt="image" src="https://github.com/user-attachments/assets/ff326c02-459a-4b03-a03a-335b1da11021" />
 
 
+### Which tool is used to analyze network data in real time?
+
+```
+Wireshark is a network protocol analyzer used to capture and analyze network packets in real time.
+1. Wireshark কী?
+Wireshark হলো একটি Network Packet Analyzer, যা Network-এর মধ্য দিয়ে যাওয়া Data Packets Capture এবং Analyze করতে পারে।
+
+```
+<img width="438" height="301" alt="image" src="https://github.com/user-attachments/assets/20c5241b-6440-464c-bd46-4abe0403cf2d" />
+
