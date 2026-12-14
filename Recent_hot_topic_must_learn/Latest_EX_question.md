@@ -192,4 +192,8 @@ ans: Puppet
 <img width="450" height="59" alt="image" src="https://github.com/user-attachments/assets/e0084c18-bc40-4751-8db1-44b5becb3a90" />
 <img width="582" height="350" alt="image" src="https://github.com/user-attachments/assets/5e2f2d3b-c36b-48ca-8172-9cc23451cc69" />
 
+<img width="638" height="194" alt="image" src="https://github.com/user-attachments/assets/8fea8f6e-2a17-41f1-8962-d28100ab9ef0" />
+<img width="681" height="63" alt="image" src="https://github.com/user-attachments/assets/f4f31b6c-a3b8-47ea-9e92-6e2c6e67d96a" />
+<img width="961" height="463" alt="image" src="https://github.com/user-attachments/assets/86aa80b7-8013-4e8c-979f-fc00556386eb" />
+
 
