@@ -175,4 +175,11 @@ Correct Answer: chmod 741
 <img width="1123" height="512" alt="image" src="https://github.com/user-attachments/assets/6cbda3a4-3604-4312-9600-ce591420fa6c" />
 <img width="854" height="466" alt="image" src="https://github.com/user-attachments/assets/8f5ae764-8282-471e-886b-e5012e5d8f93" />
 
+### Which one is a Container Orchestrator?
+```
+ans: Kubernetes
+
+```
+<img width="636" height="415" alt="image" src="https://github.com/user-attachments/assets/0f7e60bb-0aed-441f-abe0-e23147023b2f" />
+<img width="597" height="274" alt="image" src="https://github.com/user-attachments/assets/c7eb5612-f862-407d-8428-cbab74323f52" />
 
