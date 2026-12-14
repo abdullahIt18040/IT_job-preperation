@@ -157,6 +157,7 @@ Ans:Temperature = 0 generally gives the most consistent and predictable output f
 ### Which tool is used to analyze network data in real time?
 
 ```
+answer: Wireshark .
 Wireshark is a network protocol analyzer used to capture and analyze network packets in real time.
 1. Wireshark কী?
 Wireshark হলো একটি Network Packet Analyzer, যা Network-এর মধ্য দিয়ে যাওয়া Data Packets Capture এবং Analyze করতে পারে।
