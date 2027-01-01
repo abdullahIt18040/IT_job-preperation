@@ -58,3 +58,8 @@ An assembler translates assembly language into machine code.
 <img width="738" height="606" alt="image" src="https://github.com/user-attachments/assets/e488fe9c-ca8a-4b62-bcee-374b593c2a51" />
 <img width="415" height="365" alt="image" src="https://github.com/user-attachments/assets/ef876863-0793-4ee7-8f36-d116dce28259" />
 
+### Question 8: A login page constructs SQL queries by directly concatenating user-supplied usernames and passwords into SQL statements. Identify and explain the potential security vulnerability, demonstrate with an example how it can be exploited to bypass authentication, and recommend measures to prevent the vulnerability and store passwords securely.
+<img width="718" height="338" alt="image" src="https://github.com/user-attachments/assets/0db50c49-dae5-4add-a502-fc2c26ab28b0" />
+<img width="726" height="386" alt="image" src="https://github.com/user-attachments/assets/3c86a16c-35d6-4b7e-a6a0-6273c8477991" />
+
+
