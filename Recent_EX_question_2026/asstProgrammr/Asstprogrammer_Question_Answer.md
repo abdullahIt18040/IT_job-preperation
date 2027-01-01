@@ -36,3 +36,25 @@ Examples: GPT, Gemini, Llama and Claude.
 
 ```
 <img width="669" height="527" alt="image" src="https://github.com/user-attachments/assets/d7ab5300-9937-4596-b409-257c3717f3a4" />
+<img width="334" height="200" alt="image" src="https://github.com/user-attachments/assets/053e8bad-4681-4619-91b0-b00839ebf15a" />
+
+## Question 6: What are a compiler, an interpreter, and an assembler? Explain their functions and differences.
+<img width="661" height="185" alt="image" src="https://github.com/user-attachments/assets/460acc17-1076-4384-bf90-981698c3b879" />
+
+```
+
+ Assembler
+An assembler translates assembly language into machine code.
+
+```
+
+## Funtions 
+<img width="558" height="482" alt="image" src="https://github.com/user-attachments/assets/16af58cc-f84e-4816-95e4-b77dbb4894a7" />
+
+## Question 7: What is the difference between HTTP and HTTPS? Explain the HTTP request-response cycle and common HTTP methods.
+
+<img width="687" height="432" alt="image" src="https://github.com/user-attachments/assets/061de691-8c8a-4d7c-b6b5-20ec611bf372" />
+<img width="736" height="410" alt="image" src="https://github.com/user-attachments/assets/977f5313-cac3-4947-a062-a0659696beab" />
+<img width="738" height="606" alt="image" src="https://github.com/user-attachments/assets/e488fe9c-ca8a-4b62-bcee-374b593c2a51" />
+<img width="415" height="365" alt="image" src="https://github.com/user-attachments/assets/ef876863-0793-4ee7-8f36-d116dce28259" />
+
