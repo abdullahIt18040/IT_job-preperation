@@ -62,4 +62,6 @@ An assembler translates assembly language into machine code.
 <img width="718" height="338" alt="image" src="https://github.com/user-attachments/assets/0db50c49-dae5-4add-a502-fc2c26ab28b0" />
 <img width="726" height="386" alt="image" src="https://github.com/user-attachments/assets/3c86a16c-35d6-4b7e-a6a0-6273c8477991" />
 
-
+## Question 9: A ride-sharing application supports cars, motorbikes, and CNG auto-rickshaws, each with a different fare calculation method. Design the system using appropriate object-oriented programming (OOP) principles and draw a UML class diagram illustrating your design.
+<img width="792" height="649" alt="image" src="https://github.com/user-attachments/assets/95fd6acb-cf7f-4e21-9006-058923678fd7" />
+<img width="706" height="529" alt="image" src="https://github.com/user-attachments/assets/26d1f897-0218-4b15-8d45-bc1671314cb0" />
