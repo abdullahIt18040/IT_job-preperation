@@ -18,3 +18,21 @@ Natural Language Processing (NLP) is a branch of Artificial Intelligence (AI) th
 ```
 <img width="413" height="704" alt="image" src="https://github.com/user-attachments/assets/8304305e-c4d0-439f-a6dd-9a5494d2f402" />
 <img width="504" height="253" alt="image" src="https://github.com/user-attachments/assets/512727c1-6ae7-496f-9ae3-93bf150f2eb5" />
+Question 5: What is Generative AI? Explain how Large Language Models (LLMs) work and discuss their applications and challe
+
+```
+Definition of Generative AI
+Generative AI is a branch of Artificial Intelligence that can generate new content such as text, images, audio, video and computer code based on learned patterns from training data.
+
+Examples:
+- ChatGPT
+- Google Gemini
+- Microsoft Copilot
+- DALL-E
+What is an LLM?
+A Large Language Model (LLM) is an AI model trained on a large amount of text data to understand and generate human-like language.
+
+Examples: GPT, Gemini, Llama and Claude.
+
+```
+<img width="669" height="527" alt="image" src="https://github.com/user-attachments/assets/d7ab5300-9937-4596-b409-257c3717f3a4" />
