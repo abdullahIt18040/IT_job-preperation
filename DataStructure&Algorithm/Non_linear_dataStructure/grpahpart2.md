@@ -97,3 +97,4 @@ Kruskal's → Edge-based  → Uses Union-Find
 <img width="852" height="355" alt="image" src="https://github.com/user-attachments/assets/fa99a45e-4b5f-4812-882b-dbffa7dfbaa4" />
 <img width="1143" height="534" alt="image" src="https://github.com/user-attachments/assets/44bfbc8b-4c0a-4745-a115-df01ab1fad40" />
 
+<img width="678" height="208" alt="image" src="https://github.com/user-attachments/assets/06b6cf49-df09-42fa-9a96-d8ac9eb3307b" />
