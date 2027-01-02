@@ -95,7 +95,7 @@ Kruskal's → Edge-based  → Uses Union-Find
 > **Kruskal → Pick the smallest edges**
 
 <img width="852" height="355" alt="image" src="https://github.com/user-attachments/assets/fa99a45e-4b5f-4812-882b-dbffa7dfbaa4" />
-
+## Floyd-Warshall Algorithm 
 ```
 - Uses Dynamic Programming (DP).
 
