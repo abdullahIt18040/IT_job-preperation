@@ -69,6 +69,9 @@ An assembler translates assembly language into machine code.
 <img width="582" height="407" alt="image" src="https://github.com/user-attachments/assets/559321a3-5e54-4044-b334-9bc38269e1ae" />
 <img width="853" height="473" alt="image" src="https://github.com/user-attachments/assets/e1e206f9-1805-4e97-97dd-50a445df5092" 
  <img width="595" height="333" alt="image" src="https://github.com/user-attachments/assets/d1d4a9ac-c9ca-4893-ac6a-a4f597612115" />
+<img width="631" height="505" alt="image" src="https://github.com/user-attachments/assets/2577081f-24dc-46bd-8ed9-403be571c7a2" />
 
+<img width="752" height="388" alt="image" src="https://github.com/user-attachments/assets/3c427a3a-3e1d-4d17-9cb7-64826bb8e400" />
+<img width="713" height="348" alt="image" src="https://github.com/user-attachments/assets/3c5db442-c8a6-468e-84c7-fab3d88b3451" />
 
 
