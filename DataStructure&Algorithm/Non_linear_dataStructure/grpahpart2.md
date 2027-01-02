@@ -84,11 +84,16 @@ Space → O(V)
 ## Prim's vs Kruskal's
 
 ```text
+
 Prim's   → Vertex-based → Uses Priority Queue
 Kruskal's → Edge-based  → Uses Union-Find
+
 ```
 
 > **Remember:**
 > **Prim → Grow the tree**
 > **Kruskal → Pick the smallest edges**
+
+<img width="852" height="355" alt="image" src="https://github.com/user-attachments/assets/fa99a45e-4b5f-4812-882b-dbffa7dfbaa4" />
+<img width="1143" height="534" alt="image" src="https://github.com/user-attachments/assets/44bfbc8b-4c0a-4745-a115-df01ab1fad40" />
 
